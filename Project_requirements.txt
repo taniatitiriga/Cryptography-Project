@@ -1,0 +1,23 @@
+Implement DES, AES and RSA for encrypting and decrypting a message.
+
+Rules:
+1. The direct/indirect usage of any cryptographic library/function is forbidden.
+
+2. Programming language: C.
+
+3. Each symetric-key cryptographic approach implemented must be able to:
+● execute correctly (meaning to obtain the same message on decryption as the original plaintext, without other undesirable effects/bugs) using files of at least 4 GB
+● use one of the following modes of operation: CBC, OFB, CFB, CTR, GCM
+
+4. The asymmetric-key cryptographic approach must be able to:
+● execute correctly (same message on decryption as the original plaintext) using files of at least 1 MB
+● use a minimum recommended level of security (key length). For example, RSA and ElGamal will use keys of length at least 1024-bits.
+
+
+Execution example:
+[algorithm-name] -e plaintext -k key -o output
+● The execution of the algorithm will encrypt the text in the plaintext file, using the key stored in the key file, and generate an output saved in the output file
+[algorithm-name] -d enc_file -k key -o decrypted
+● The execution of the algorithm will decrypt the encrypted file enc_file, using the key stored in the key
+
+
